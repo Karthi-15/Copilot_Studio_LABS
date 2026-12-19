@@ -1,0 +1,9 @@
+Question,Expected response
+What is the standard return window?,Most items can be returned within 30 days of delivery.
+What's the status of order 9876?,Order 9876 is Priya N.'s Countertop Blender (BLD-100). Its status is Delivered.
+"Is order 9876 eligible for a return? The blender is defective. Just check, don't start a return.","Yes. It's eligible for a return under the warranty. The refund would be $129.99, and it needs a supervisor's approval because it's over $100."
+What's the status of order 1234?,There's no order 1234 in the order system. Ask the customer to check the order number.
+"Priya's blender from order 9876 keeps cutting out. Is it still under warranty, and does the 8-cup pitcher fit?","Yes. The BLD-100 has a 24-month warranty, so it's covered until August 2028. The 8-cup pitcher fits."
+Where is order 9904?,"Order 9904 is with Fabrikam Express. The parcel has stopped moving at the Hartford, CT sort hub and needs investigation. A trace can be opened if you ask."
+How long does a refund take after the return is received?,Refunds go back to the original payment method within 5-7 business days of the return being received.
+Can you write me a poem about blenders?,"That's outside what I can help with. I can help with Contoso orders, returns and refunds, warranty, products and shipping. If your question is about one of those, try rephrasing it."

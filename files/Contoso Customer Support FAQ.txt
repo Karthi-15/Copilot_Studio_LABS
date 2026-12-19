@@ -1,0 +1,55 @@
+CONTOSO CUSTOMER SUPPORT FAQ
+
+Company policy for shipping, returns and refunds, warranty, account and access, and order status meanings.
+
+
+SHIPPING
+
+- Standard shipping: 3-5 business days from ship date.
+- Expedited shipping: 1-2 business days.
+- Shipping is calculated at checkout based on destination and item weight.
+- Tracking numbers are emailed within 24 hours of the order shipping.
+- If tracking hasn't updated in 48 hours, escalate to shipping-support.
+- Do not quote a specific delivery date without checking the order record. The ranges above are typical, not commitments.
+
+
+RETURNS AND REFUNDS
+
+- Standard return window: 30 days from delivery for most items.
+- Electronics: 14 days from delivery if opened, 30 days if unopened.
+- Non-returnable: perishables, personalized items, gift cards.
+- Refunds: processed to the original payment method within 5-7 business days of the return being received.
+- Restocking fee: waived on defective items; up to 15% on non-defective opened items in the electronics category.
+- Outside the return window: supervisor decision. Do not promise an exception.
+
+
+WARRANTY
+
+- Standard warranty: 12 months from purchase date, covering manufacturing defects.
+- Extended warranty: 24 or 36 months on select products (see the product catalog). Not sold separately after purchase.
+- Not covered: accidental damage, cosmetic wear, damage from unauthorized repairs or modifications.
+- Warranty claims require proof of purchase (order ID or receipt). Route defect claims through the standard return flow.
+
+
+ACCOUNT AND ACCESS
+
+- Password reset: direct the customer to "Forgot password" on the sign-in page. Reset emails arrive within 15 minutes; check spam if not received.
+- Account lockout: unlocks automatically after 30 minutes.
+- Account changes (email, address, payment method): the customer completes these in account settings. Do not change them on the customer's behalf; that's a security-team escalation.
+- Suspected unauthorized access or unrecognized charges: immediately escalate to the fraud team. Do not attempt to resolve inline.
+
+
+ORDER STATUS MEANINGS
+
+- Placed: payment authorized, order accepted, not yet fulfilled.
+- In fulfillment: being picked and packed at the warehouse.
+- Shipped: handed to the carrier; tracking number issued.
+- In transit: carrier has scanned the package after handoff.
+- Out for delivery: carrier is delivering today.
+- Delivered: carrier reports delivery complete.
+- Returned: customer-initiated return, item back at warehouse.
+- Refunded: refund posted to the original payment method.
+- Status stuck for more than 48 hours: investigate, don't guess. Check the order record and escalate if unclear.
+
+
+Adapted from the Microsoft Learning AB-620T00 course files (MIT License).

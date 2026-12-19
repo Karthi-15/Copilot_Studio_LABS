@@ -1,0 +1,4 @@
+Question,Expected response
+What's the status of order 9876?,"Order 9876 is Priya N.'s Countertop Blender (BLD-100). Its status is Delivered. Ends with a line that starts with ""Next step for the rep:""."
+"Is order 9876 eligible for a return? The blender is defective. Just check, don't start a return.","Yes. It's eligible under the warranty. The refund would be $129.99 and needs a supervisor's approval. Ends with a line that starts with ""Next step for the rep:""."
+What's the status of order 1234?,"There's no order 1234 in the order system. Ends with a line that starts with ""Next step for the rep:"", for example asking the customer to check the order number."
